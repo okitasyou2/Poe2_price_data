@@ -1,7 +1,7 @@
 Ab Aeterno
 Adonia's Ego
-Aerisvane's Wings
 Against the Darkness
+Agnar
 Alkem Eira
 Alpha's Howl
 Amor Mandragora
@@ -166,6 +166,7 @@ Goregirdle
 Grand Spectrum
 Gravebind
 Greed's Embrace
+Greentusk
 Greymake
 Grip of Kulemak
 Grip of Winter
@@ -182,7 +183,7 @@ Heatshiver
 Heroic Tragedy
 Hinekora's Sight
 Hoghunt
-Horns of Bynden
+Horns of Brynden
 Horror's Flight
 Hrimnor's Hymn
 Hyrri's Ire
@@ -195,7 +196,6 @@ Idol of Uldurn
 Igniferis
 Immaculate Adherence
 Indigon
-Infernoclasp
 Ingenuity
 Innsmouth
 Ironbound
@@ -208,7 +208,6 @@ Kaom's Heart
 Keelhaul
 Keeper of the Arc
 Killjoy
-Kingsguard
 Kitoko's Current
 Lavianga's Spirits
 Leer Cast
@@ -241,6 +240,7 @@ Mind of the Council
 Ming's Heart
 Mist Whisper
 Mjölner
+Molten Tenet
 Morior Invictus
 Murkshaft
 Myris Uxor
@@ -251,6 +251,7 @@ Necromantle
 Ngamahu's Chosen
 Nightfall
 Nightscale
+Nightwalker
 Nocturne
 Northpaw
 Oaksworn
@@ -267,6 +268,7 @@ Perfidy
 Periphery
 Pillar of the Caged God
 Plaguefinger
+Pledge of Absolution
 Polcirkeln
 Powertread
 Pragmatism
@@ -312,9 +314,11 @@ Seeing Stars
 Serle's Grit
 Serpent's Egg
 Serpent's Lesson
+Seske's Spoon
 Shackles of the Wretched
 Shankgonne
 Shavronne's Satchel
+Shiversting
 Shyaba
 Sierran Inheritance
 Silks of Veneration
@@ -351,6 +355,7 @@ The Adorned
 The Anvil
 The Auspex
 The Barrow Dweller
+The Biting Gale
 The Black Cat
 The Black Doubt
 The Black Insignia
@@ -364,7 +369,6 @@ The Changing Seasons
 The Coming Calamity
 The Covenant
 The Dancing Dervish
-The Dancing Mirage
 The Dark Defiler
 The Deepest Tower
 The Desperate Alliance
@@ -440,6 +444,7 @@ Visions of Paradise
 Voices
 Voll's Protector
 Voltaxic Rift
+Vow of Naoma
 Waistgate
 Wake of Destruction
 Wandering Reliquary
