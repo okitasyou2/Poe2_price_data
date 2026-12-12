@@ -56,5 +56,19 @@
     "성소 셉터": "skill.impurity",
     "진노 셉터": "skill.fulmination",
     "룬숙련 도가니 거대 방패": "skill.parry",
-    "드루이드 지팡이": "skill.crushing_earth"
+    "드루이드 지팡이": "skill.crushing_earth",
+    "부패": "skill.corpse_cloud",
+    "조각난 달 차디찬 마법봉": "skill.arohongui_blood_moon",
+    "재 소환사 이글거리는 마법봉": "skill.flame_effigy",
+    "차디찬 마법봉": "skill.shard_of_winter",
+    "이글거리는 마법봉": "skill.flame_effigy",
+    "에르빅의 지팡이 드루이드 지팡이": "skill.crushing_earth",
+    "비명을 잡는 그물 포효하는 지팡이": "skill.unleash",
+    "어둠 속의 감시자 썩은 나무 노": "skill.abyssal_pact",
+    "분리 지팡이": "skill.soulrend",
+    "썩은 나무 노": "skill.abyssal_pact",
+    "죽음의 손길 움켜잡는 셉터": "skill.heart_of_ice",
+    "시간의 모래 시간 셉터": "skill.transience",
+    "움켜잡는 셉터": "skill.heart_of_ice",
+    "시간 셉터": "skill.transience"
 }

@@ -1,5 +1,6 @@
 Aberrant Sledge
 Absent Amulet
+Abyssal Cuirass
 Abyssal Flail
 Abyssal Signet
 Acrid Wand
@@ -8,7 +9,9 @@ Adherent Cuffs
 Adherent Leggings
 Adherent's Raiment
 Adorned Coat
+Adorned Gloves
 Adorned Wraps
+Aegis Buckler
 Aegis Quarterstaff
 Aeonic Quarterstaff
 Aged Cuffs
@@ -20,8 +23,10 @@ Alpha Talisman
 Altar Robe
 Amber Amulet
 Amethyst Ring
+Amphora Trap
 Ancestor Tower Shield
 Ancestral Mail
+Ancestral Sword
 Ancestral Tiara
 Anchorite Garb
 Ancient Buckler
@@ -30,28 +35,34 @@ Ancient Leggings
 Ancient Mail
 Ancient Mitts
 Ancient Visor
+Anima Quarterstaff
 Antler Focus
 Anvil Maul
 Apostle Leggings
 Arcane Raiment
 Arced Blade
 Arched Greataxe
+Archon Crown
 Arcing Quarterstaff
 Arming Longsword
 Array Buckler
 Arrayed Focus
+Arsonist's Trap
 Artillery Bow
 Ascetic Garb
 Ashbark Talisman
 Ashen Staff
 Assassin Garb
+Attuned Focus
 Attuned Wand
+Aureate Targe
 Austere Garb
 Avian Mask
 Avian Robe
 Avian Targe
 Avian Tiara
 Azure Amulet
+Balanced Longsword
 Bandage Wraps
 Bandit Hatchet
 Bandit Mace
@@ -73,6 +84,7 @@ Battle Pick
 Beaded Circlet
 Bearded Axe
 Bearskin Mantle
+Belted Coat
 Biostatic Ring
 Blackfire Crossbow
 Blacksmith Maul
@@ -81,7 +93,9 @@ Blacksteel Gauntlets
 Blacksteel Sabatons
 Blacksteel Tower Shield
 Bladed Quarterstaff
+Bladed Shoes
 Bladed Spear
+Bladed Trap
 Bladeguard Buckler
 Blazon Crest Shield
 Bleak Crossbow
@@ -89,6 +103,7 @@ Bloodletting Dagger
 Bloodstone Amulet
 Blunt Quiver
 Boarding Hatchet
+Bold Sabatons
 Bolstered Mitts
 Bolting Quarterstaff
 Bombard Crossbow
@@ -103,6 +118,7 @@ Braced Sabatons
 Braced Tower Shield
 Braided Cuffs
 Branched Spear
+Brazier Trap
 Breach Ring
 Brigand Mace
 Brigand Mask
@@ -138,24 +154,32 @@ Changeling Talisman
 Charged Dirk
 Charmed Shoes
 Charred Shortsword
+Chieftain Bow
 Chieftain Cuirass
 Chieftain Sword
 Chiming Staff
 Chiseled Targe
+Chronal Sceptre
 Cinched Boots
 Cinderbark Talisman
 Cinquedea
 Clamping Trap
+Clandestine Jacket
+Clasped Sceptre
 Clay Trap
 Claymore
 Cleric Vestments
 Cloaked Mail
+Clockwork Trap
 Closed Helm
 Coiled Buckler
+Colosseum Plate
 Commander Gauntlets
 Commander Greathelm
 Commander Sword
 Composite Bow
+Condemned Talisman
+Conduit Trap
 Conjurer Mantle
 Conqueror Plate
 Construct Crossbow
@@ -173,6 +197,7 @@ Covert Hood
 Cowled Helm
 Crackling Quarterstaff
 Crescent Axe
+Crescent Dagger
 Crescent Quarterstaff
 Crescent Targe
 Crimson Amulet
@@ -193,31 +218,39 @@ Cultist Focus
 Cultist Gauntlets
 Cultist Greathammer
 Cultist Tower Shield
+Cumbrous Crossbow
 Cursespeaker's Robe
 Cutlass
 Daggerfoot Shoes
+Dark Blade
 Dastard Armour
 Death Mail
 Death Mantle
 Death Mask
 Decorated Helm
+Dedalian Crossbow
 Deerstalker Hood
+Defiant Tower Shield
+Deified Crest Shield
 Dekharan Crest Shield
 Descry Crest Shield
 Desert Buckler
 Desert Cap
 Desert Circlet
 Desolate Crossbow
+Destroyer Mitts
 Detailed Mitts
 Disintegrating Maul
 Distorted Amulet
 Divine Crown
 Domed Helm
 Double Belt
+Double Limb Bow
 Doubled Gauntlets
 Dragonscale Boots
 Drakeskin Boots
 Dread Hatchet
+Dread Longsword
 Dreaming Quarterstaff
 Druidic Circlet
 Druidic Crown
@@ -232,6 +265,7 @@ Dusk Ring
 Dyad Crossbow
 Edged Buckler
 Effigial Tower Shield
+Elaborate Sandals
 Elegant Crossbow
 Elegant Glaive
 Elegant Greathelm
@@ -246,20 +280,25 @@ Embellished Gloves
 Ember Greataxe
 Emblem Crest Shield
 Embossed Boots
+Embroidered Boots
 Embroidered Gloves
 Emerald Ring
+Empyreal Crest Shield
 Engraved Bracers
 Engraved Crest Shield
 Engraved Crossbow
 Engraved Focus
 Engraved Helm
 Engraved Knife
+Enlightened Robe
+Esoteric Crossbow
 Evangelist Garb
 Execratus Hammer
 Executioner Greataxe
 Explorer Armour
 Exquisite Vest
 Extended Cleaver
+Extravagant Crossbow
 Face Mask
 Faithful Leggings
 Falchion
@@ -275,6 +314,7 @@ Feathered Robe
 Feathered Sandals
 Feathered Targe
 Feathered Tiara
+Featherweight Boots
 Felled Greatclub
 Felt Cap
 Fierce Greathelm
@@ -288,6 +328,7 @@ Flared Boots
 Flared Mace
 Flax Sandals
 Flexed Crossbow
+Flexile Sabatons
 Flourished Longsword
 Flowing Raiment
 Flying Spear
@@ -301,6 +342,7 @@ Fortress Tower Shield
 Frayed Shoes
 Freebooter Cap
 Frenzied Talisman
+Frigid Wand
 Full Plate
 Fungal Talisman
 Fur Plate
@@ -308,6 +350,7 @@ Fur-lined Targe
 Furtive Wraps
 Fury Cleaver
 Fury Talisman
+Gallant Helm
 Galvanic Wand
 Garment
 Gauze Wraps
@@ -316,12 +359,15 @@ Gemini Bow
 Gemini Crossbow
 Giant Maul
 Gilded Vestments
+Gilt Leggings
 Glacial Fortress
+Gladiator Armour
 Gladiatorial Helm
 Glass Shank
 Gleaming Cuffs
 Gloam Amulet
 Gloam Ring
+Glorious Plate
 Glowering Crest Shield
 Gold Amulet
 Gold Circlet
@@ -333,27 +379,36 @@ Golden Targe
 Golden Visage
 Goldwork Sabatons
 Goldworked Tower Shield
+Goliath Greathelm
 Gothic Quarterstaff
 Gothic Sword
+Graceful Quarterstaff
 Grand Bracers
 Grand Cuisses
 Grand Manchettes
 Grand Regalia
 Grand Spear
+Grand Targe
 Grand Visage
 Grasping Mail
 Grasping Ring
 Great Flail
+Greatbow
+Greatmace
+Greatsword
 Grim Gloves
 Grinning Mask
 Guarded Flail
 Guarded Helm
 Guardian Bow
+Guardian Greathelm
 Guardian Quarterstaff
 Guardian Spear
 Gutspike Buckler
 Hallowed Crown
 Hallowed Focus
+Hardened Bracers
+Hardleather Coat
 Hardwood Spear
 Hardwood Targe
 Hatungo Garb
@@ -366,6 +421,7 @@ Heavy Bow
 Heavy Crown
 Heavy Greathammer
 Heavy Plate
+Heavy Trap
 Hefty Quarterstaff
 Heirloom Cuffs
 Helix Spear
@@ -373,13 +429,18 @@ Heraldric Tower Shield
 Hermit Garb
 Heroic Armour
 Hewn Mask
+Hexed Blade
 Hexer's Robe
 Holy Flail
+Holy Longsword
 Homeguard Greathelm
+Honed Dagger
 Hooded Mask
 Hook Axe
+Hook Trap
 Horned Crown
 Howling Talisman
+Hungering Longsword
 Hunter Hood
 Hunting Bracers
 Hunting Coat
@@ -387,8 +448,12 @@ Hunting Shoes
 Hunting Spear
 Icicle Flail
 Imperial Greathelm
+Imperial Robe
+Imperial Sword
+Infernal Crossbow
 Inquisitor Crown
 Intricate Crest Shield
+Intricate Crossbow
 Intricate Gloves
 Invoking Belt
 Iron Buckler
@@ -410,6 +475,7 @@ Jade Talisman
 Jade Tiara
 Jagged Greataxe
 Jagged Spear
+Jaw Trap
 Jewelled Gloves
 Jingling Buckler
 Jingling Crest Shield
@@ -418,8 +484,10 @@ Juggernaut Plate
 Jungle Tiara
 Kalguuran Cuffs
 Kalguuran Forgehammer
+Kalguuran Shortsword
 Kamasan Tiara
 Keth Raiment
+Khanda
 Kinetic Ring
 Knight Armour
 Knightly Mitts
@@ -432,33 +500,41 @@ Lament Amulet
 Laminate Buckler
 Lapis Amulet
 Lattice Sandals
+Lavish Crown
 Layered Gauntlets
 Layered Vest
 Lazuli Ring
+Lead Trap
 Leaden Greathammer
 Leather Buckler
 Leather Vest
 Leatherbound Hood
+Leatherplate Boots
+Lethal Trap
 Leyline Focus
 Light Halberd
 Linen Belt
 Linen Wraps
 Lionheart Greaves
+Lithe Blade
 Lizardscale Boots
 Lizardscale Coat
 Long Belt
 Long Quarterstaff
 Lumbering Talisman
+Lumen Mace
 Lunar Amulet
 Lunar Quarterstaff
 Luxurious Robe
 Luxurious Slippers
+Machete
 Magus Tiara
 Mail Belt
 Mail Breaker
 Mail Sabatons
 Mail Vestments
 Mailed Crown
+Maji Platemail
 Maji Talisman
 Makeshift Crossbow
 Mammoth Targe
@@ -472,20 +548,31 @@ Masked Greathelm
 Massive Greathammer
 Massive Mitts
 Massive Spear
+Masterwork Trap
+Mechanised Trap
+Medallion Trap
 Mercenary Greathelm
 Mercenary Targe
+Messer
 Metalworked Tower Shield
+Midnight Dirk
 Militant Bow
 Mnemonic Ring
 Molten Hammer
+Molten Shortsword
+Monastic Garb
 Montante
 Monument Greataxe
+Monument Greaves
 Moon Dagger
 Morning Star
+Mortuary Sword
+Mosaic Targe
 Moulded Mitts
 Mystic Raiment
 Narrow Hood
 Nettle Talisman
+Noble Circlet
 Noble Greathelm
 Noble Sabatons
 Noble Tower Shield
@@ -501,15 +588,19 @@ Omen Sceptre
 Ominous Gloves
 Oneiric Ring
 Opulent Gloves
+Oracular Focus
 Orichalcum Spear
 Ornate Belt
 Ornate Buckler
 Ornate Cuffs
 Ornate Gauntlets
 Ornate Greaves
+Ornate Knife
+Ornate Longsword
 Ornate Mitts
 Ornate Plate
 Ornate Ringmail
+Overclad Armour
 Padded Leggings
 Painted Buckler
 Painted Crest Shield
@@ -533,11 +624,15 @@ Penumbra Amulet
 Penumbra Ring
 Perching Staff
 Permafrost Staff
+Phalanx Tower Shield
 Phantom Kris
 Piercing Crossbow
 Pilgrim Vestments
+Pious Leggings
+Pious Quarterstaff
 Plate Belt
 Plate Gauntlets
+Plate Piercer
 Plated Buckler
 Plated Greaves
 Plated Mace
@@ -549,18 +644,21 @@ Pointed Maul
 Polished Bracers
 Polished Targe
 Portent Amulet
+Precise Greathammer
 Primal Markings
 Primal Talisman
 Primed Quiver
 Prismatic Ring
 Profane Cleaver
 Pronged Spear
+Prospero's Coin
 Protector Bow
 Pyrophyte Staff
 Quartered Crest Shield
 Quickslip Shoes
 Quilted Vest
 Rabid Talisman
+Radiant Focus
 Raider Plate
 Rambler Jacket
 Rampart Tower Shield
@@ -572,31 +670,39 @@ Razor Quarterstaff
 Reaching Quarterstaff
 Reaping Staff
 Reaver Glaive
+Reckoner Jacket
 Recurve Bow
 Reefsteel Greaves
 Refined Bracers
 Refined Breach Ring
+Refined Trap
 Reflecting Staff
+Regalia Longsword
 Rending Halberd
+Rending Staff
 Revered Vestments
 Rhoahide Coat
 Rider Bow
 Ridged Buckler
 Riding Coat
+Righteous Cuffs
 Ring
 Ring Flail
 Ring Mail
 Ringed Buckler
 Ringmail Gauntlets
 Rippled Longsword
+Ritual Dagger
 Ritual Sword
 River Raiment
 Riveted Mitts
 Roaring Staff
+Roaring Talisman
 Robust Crossbow
 Rogue Armour
 Rope Cuffs
 Rotted Hood
+Rotwood Oar
 Rough Greaves
 Royal Tower Shield
 Ruby Ring
@@ -606,6 +712,7 @@ Runed Focus
 Runefather's Grasping Mail
 Runeforged Adherent Cuffs
 Runeforged Adherent's Raiment
+Runeforged Adorned Gloves
 Runeforged Adorned Wraps
 Runeforged Aged Cuffs
 Runeforged Altar Robe
@@ -618,8 +725,11 @@ Runeforged Ancient Cuffs
 Runeforged Ancient Mitts
 Runeforged Antler Focus
 Runeforged Apostle Leggings
+Runeforged Arced Blade
+Runeforged Archon Crown
 Runeforged Arrayed Focus
 Runeforged Ascetic Garb
+Runeforged Attuned Focus
 Runeforged Austere Garb
 Runeforged Avian Mask
 Runeforged Avian Targe
@@ -628,13 +738,16 @@ Runeforged Barbed Spear
 Runeforged Baroque Gloves
 Runeforged Baroque Targe
 Runeforged Barricade Tower Shield
+Runeforged Bastard Sword
 Runeforged Bastion Sabatons
 Runeforged Beaded Circlet
+Runeforged Belted Coat
 Runeforged Blacksteel Crest Shield
 Runeforged Blacksteel Gauntlets
 Runeforged Blacksteel Sabatons
 Runeforged Bladeguard Buckler
 Runeforged Blazon Crest Shield
+Runeforged Bold Sabatons
 Runeforged Bolstered Mitts
 Runeforged Bone Raiment
 Runeforged Bound Bracers
@@ -648,6 +761,7 @@ Runeforged Bronze Greaves
 Runeforged Buckled Wraps
 Runeforged Bulwark Greaves
 Runeforged Bulwark Tower Shield
+Runeforged Burnished Gauntlets
 Runeforged Cabalist Helm
 Runeforged Carved Greaves
 Runeforged Carved Targe
@@ -662,9 +776,11 @@ Runeforged Charmed Shoes
 Runeforged Chieftain Cuirass
 Runeforged Chiseled Targe
 Runeforged Cinched Boots
+Runeforged Clandestine Jacket
 Runeforged Cleric Vestments
 Runeforged Cloaked Mail
 Runeforged Closed Helm
+Runeforged Colosseum Plate
 Runeforged Commander Gauntlets
 Runeforged Commander Greathelm
 Runeforged Composite Bow
@@ -674,6 +790,7 @@ Runeforged Corsair Cap
 Runeforged Corsair Coat
 Runeforged Corsair Vest
 Runeforged Covered Sabatons
+Runeforged Covert Hood
 Runeforged Cowled Helm
 Runeforged Crescent Quarterstaff
 Runeforged Crescent Targe
@@ -692,10 +809,13 @@ Runeforged Daggerfoot Shoes
 Runeforged Dastard Armour
 Runeforged Death Mail
 Runeforged Death Mantle
+Runeforged Death Mask
+Runeforged Decorated Helm
 Runeforged Deerstalker Hood
 Runeforged Dekharan Crest Shield
 Runeforged Desert Buckler
 Runeforged Desert Cap
+Runeforged Destroyer Mitts
 Runeforged Detailed Mitts
 Runeforged Divine Crown
 Runeforged Doubled Gauntlets
@@ -708,6 +828,8 @@ Runeforged Dunerunner Sandals
 Runeforged Dyad Crossbow
 Runeforged Edged Buckler
 Runeforged Effigial Tower Shield
+Runeforged Elaborate Sandals
+Runeforged Elegant Focus
 Runeforged Elegant Greathelm
 Runeforged Elegant Greaves
 Runeforged Elegant Plate
@@ -717,8 +839,12 @@ Runeforged Elementalist Robe
 Runeforged Elite Greathelm
 Runeforged Emblem Crest Shield
 Runeforged Embossed Boots
+Runeforged Embroidered Boots
+Runeforged Embroidered Gloves
+Runeforged Engraved Bracers
 Runeforged Engraved Focus
 Runeforged Explorer Armour
+Runeforged Exquisite Vest
 Runeforged Face Mask
 Runeforged Faithful Leggings
 Runeforged Falconer's Jacket
@@ -737,6 +863,7 @@ Runeforged Fine Bracers
 Runeforged Firm Bracers
 Runeforged Flared Boots
 Runeforged Flax Sandals
+Runeforged Flexile Sabatons
 Runeforged Flowing Raiment
 Runeforged Forge Maul
 Runeforged Forked Spear
@@ -746,10 +873,15 @@ Runeforged Frayed Shoes
 Runeforged Freebooter Cap
 Runeforged Full Plate
 Runeforged Fur Plate
+Runeforged Furtive Wraps
+Runeforged Gallant Helm
 Runeforged Garment
 Runeforged Gauze Wraps
+Runeforged Gilded Vestments
+Runeforged Gilt Leggings
 Runeforged Gladiatorial Helm
 Runeforged Gleaming Cuffs
+Runeforged Glorious Plate
 Runeforged Glowering Crest Shield
 Runeforged Gold Circlet
 Runeforged Gold Gloves
@@ -757,18 +889,23 @@ Runeforged Goldcast Cuffs
 Runeforged Golden Mail
 Runeforged Golden Targe
 Runeforged Goldworked Tower Shield
+Runeforged Goliath Greathelm
 Runeforged Gothic Quarterstaff
 Runeforged Grand Bracers
 Runeforged Grasping Mail
 Runeforged Grim Gloves
 Runeforged Grinning Mask
 Runeforged Guarded Helm
+Runeforged Guardian Greathelm
 Runeforged Gutspike Buckler
 Runeforged Hallowed Crown
 Runeforged Hallowed Focus
+Runeforged Hardened Bracers
+Runeforged Hardleather Coat
 Runeforged Hardwood Spear
 Runeforged Hardwood Targe
 Runeforged Hatungo Garb
+Runeforged Havoc Raiment
 Runeforged Hawker's Jacket
 Runeforged Heartcarver Mantle
 Runeforged Heavy Crown
@@ -783,6 +920,7 @@ Runeforged Hunter Hood
 Runeforged Hunting Shoes
 Runeforged Hunting Spear
 Runeforged Imperial Greathelm
+Runeforged Imperial Robe
 Runeforged Inquisitor Crown
 Runeforged Intricate Crest Shield
 Runeforged Intricate Gloves
@@ -807,20 +945,24 @@ Runeforged Knight Armour
 Runeforged Knightly Mitts
 Runeforged Lace Hood
 Runeforged Laced Boots
+Runeforged Lamellar Mail
 Runeforged Laminate Buckler
 Runeforged Lattice Sandals
+Runeforged Lavish Crown
 Runeforged Layered Gauntlets
 Runeforged Layered Vest
 Runeforged Leaden Greathammer
 Runeforged Leather Buckler
 Runeforged Leather Vest
 Runeforged Leatherbound Hood
+Runeforged Leatherplate Boots
 Runeforged Leyline Focus
 Runeforged Linen Wraps
 Runeforged Lizardscale Boots
 Runeforged Lizardscale Coat
 Runeforged Long Quarterstaff
 Runeforged Luxurious Slippers
+Runeforged Magus Tiara
 Runeforged Mail Sabatons
 Runeforged Mail Vestments
 Runeforged Makeshift Crossbow
@@ -832,10 +974,13 @@ Runeforged Marching Mace
 Runeforged Martyr Crown
 Runeforged Masked Greathelm
 Runeforged Massive Mitts
+Runeforged Monastic Garb
+Runeforged Monument Greaves
 Runeforged Morning Star
 Runeforged Moulded Mitts
 Runeforged Mystic Raiment
 Runeforged Nettle Talisman
+Runeforged Noble Circlet
 Runeforged Noble Greathelm
 Runeforged Noble Sabatons
 Runeforged Noble Tower Shield
@@ -845,6 +990,7 @@ Runeforged Omen Crest Shield
 Runeforged Opulent Gloves
 Runeforged Ornate Buckler
 Runeforged Ornate Cuffs
+Runeforged Ornate Gauntlets
 Runeforged Ornate Greaves
 Runeforged Ornate Mitts
 Runeforged Ornate Plate
@@ -858,10 +1004,13 @@ Runeforged Pearl Buckler
 Runeforged Pelage Targe
 Runeforged Pelt Leggings
 Runeforged Pelt Mantle
+Runeforged Phalanx Tower Shield
 Runeforged Pilgrim Vestments
+Runeforged Pious Leggings
 Runeforged Plate Gauntlets
 Runeforged Plated Buckler
 Runeforged Plated Vestments
+Runeforged Plumed Cap
 Runeforged Plumed Focus
 Runeforged Pointed Maul
 Runeforged Polished Bracers
@@ -873,11 +1022,14 @@ Runeforged Raider Plate
 Runeforged Rambler Jacket
 Runeforged Rampart Tower Shield
 Runeforged Rawhide Boots
+Runeforged Reckoner Jacket
 Runeforged Recurve Bow
 Runeforged Reefsteel Greaves
 Runeforged Refined Bracers
+Runeforged Revered Vestments
 Runeforged Rhoahide Coat
 Runeforged Ridged Buckler
+Runeforged Righteous Cuffs
 Runeforged Ringed Buckler
 Runeforged Ringmail Gauntlets
 Runeforged River Raiment
@@ -899,6 +1051,7 @@ Runeforged Sandsworn Sandals
 Runeforged Sandsworn Tiara
 Runeforged Scale Mail
 Runeforged Scalper's Jacket
+Runeforged Scholar's Raiment
 Runeforged Scoundrel Jacket
 Runeforged Scout's Vest
 Runeforged Seastorm Mantle
@@ -909,9 +1062,11 @@ Runeforged Secured Wraps
 Runeforged Seer Crest Shield
 Runeforged Sekhema Sandals
 Runeforged Sekheman Crest Shield
+Runeforged Sentinel Greathelm
 Runeforged Serpentscale Boots
 Runeforged Serpentscale Coat
 Runeforged Shabby Hood
+Runeforged Shaded Mask
 Runeforged Shaman Mantle
 Runeforged Shamanistic Leggings
 Runeforged Shielded Helm
@@ -957,8 +1112,10 @@ Runeforged Stone Targe
 Runeforged Stone Tower Shield
 Runeforged Stratified Targe
 Runeforged Straw Sandals
+Runeforged Strider Vest
 Runeforged Studded Boots
 Runeforged Studded Greatclub
+Runeforged Studded Sandals
 Runeforged Studded Targe
 Runeforged Studded Vest
 Runeforged Suede Bracers
@@ -974,8 +1131,11 @@ Runeforged Tense Crossbow
 Runeforged Thane Mail
 Runeforged Threaded Shoes
 Runeforged Tideseer Mantle
+Runeforged Titan Mitts
 Runeforged Tonal Focus
 Runeforged Torn Gloves
+Runeforged Totemic Greaves
+Runeforged Tournament Mail
 Runeforged Trailblazer Armour
 Runeforged Trapper Hood
 Runeforged Treerunner Shoes
@@ -983,6 +1143,7 @@ Runeforged Tribal Mask
 Runeforged Trimmed Greaves
 Runeforged Twig Circlet
 Runeforged Twig Focus
+Runeforged Utility Wraps
 Runeforged Utzaal Cuirass
 Runeforged Vaal Crest Shield
 Runeforged Vaal Cuirass
@@ -993,6 +1154,8 @@ Runeforged Vaal Tower Shield
 Runeforged Vaal Wraps
 Runeforged Vagabond Armour
 Runeforged Veiled Mask
+Runeforged Velour Shoes
+Runeforged Velvet Cap
 Runeforged Vermeil Circlet
 Runeforged Veteran Sabatons
 Runeforged Vicious Talisman
@@ -1030,6 +1193,7 @@ Runeforged Wrapped Sandals
 Runeforged Wyrmscale Coat
 Runeforged Zealot Bow
 Runeforged Zealot Gauntlets
+Runeforged Zenith Vestments
 Runemastered Aberrant Sledge
 Runemastered Adorned Coat
 Runemastered Aged Cuffs
@@ -1228,6 +1392,7 @@ Runemastered Utility Wraps
 Runemastered Vaal Cuirass
 Runemastered Vaal Tower Shield
 Runemastered Vagabond Armour
+Runemastered Vampiric Longsword
 Runemastered Veiled Mask
 Runemastered Velour Shoes
 Runemastered Velvet Cap
@@ -1254,6 +1419,7 @@ Runic Shortsword
 Runner Vest
 Rusted Cuirass
 Rusted Greathelm
+Sabre
 Sacral Quiver
 Sacramental Robe
 Sacred Focus
@@ -1278,6 +1444,7 @@ Scoundrel Armour
 Scoundrel Jacket
 Scout's Vest
 Seaglass Spear
+Searing Wand
 Seastorm Mantle
 Sectarian Crest Shield
 Sectioned Bracers
@@ -1286,10 +1453,12 @@ Secured Wraps
 Seer Crest Shield
 Sekhema Sandals
 Sekheman Crest Shield
+Sentinel Greathelm
 Serpentscale Boots
 Serpentscale Coat
 Serrated Quiver
 Shabby Hood
+Shaded Mask
 Shaman Mantle
 Shamanistic Leggings
 Shielded Helm
@@ -1301,6 +1470,7 @@ Shrouded Vest
 Sickle Sword
 Siege Crossbow
 Sigil Crest Shield
+Signet Cuffs
 Silk Robe
 Silk Slippers
 Silverbuckled Shoes
@@ -1325,6 +1495,7 @@ Smooth Quarterstaff
 Smuggler Coat
 Snakewood Greathammer
 Snakewood Shortbow
+Snare Trap
 Soaring Mask
 Soaring Spear
 Soaring Targe
@@ -1337,6 +1508,8 @@ Solemn Maul
 Solid Mask
 Sombre Gloves
 Sorcerous Tiara
+Spectral Kris
+Spike Trap
 Spiked Bracers
 Spiked Buckler
 Spiked Club
@@ -1363,12 +1536,14 @@ Steelpoint Shoes
 Stellar Amulet
 Stitched Gloves
 Stocky Mitts
+Stoic Crest Shield
 Stoic Sceptre
 Stone Cuirass
 Stone Flail
 Stone Greaves
 Stone Targe
 Stone Tower Shield
+Storm Dagger
 Stout Crossbow
 Stratified Targe
 Straw Sandals
@@ -1379,6 +1554,7 @@ Striking Spear
 Structured Hammer
 Studded Boots
 Studded Greatclub
+Studded Sandals
 Studded Targe
 Studded Vest
 Sturdy Crossbow
@@ -1397,6 +1573,7 @@ Tearing Flail
 Tempered Mitts
 Templar Vestments
 Temple Maul
+Temple Spear
 Tenebrous Amulet
 Tenebrous Crown
 Tenebrous Ring
@@ -1412,6 +1589,8 @@ Topaz Ring
 Torment Club
 Torn Gloves
 Totemic Greatclub
+Totemic Greaves
+Tournament Mail
 Toxic Quiver
 Trailblazer Armour
 Trapper Hood
@@ -1424,6 +1603,7 @@ Trimmed Greaves
 Twig Circlet
 Twig Focus
 Twilight Longsword
+Twilight Tiara
 Twin Bow
 Twin Crossbow
 Twin Flail
@@ -1431,7 +1611,10 @@ Twisted Amulet
 Twisted Wand
 Two-Point Quiver
 Two-Stone Ring
+Tyrant Blade
+Umbral Garb
 Unset Ring
+Urn Trap
 Utility Belt
 Utility Wraps
 Utzaal Cuirass
@@ -1444,11 +1627,13 @@ Vaal Tower Shield
 Vaal Wraps
 Vagabond Armour
 Vampiric Longsword
+Vampiric Sword
 Varnished Crossbow
 Veiled Mask
 Velour Shoes
 Velvet Cap
 Venerable Defender
+Venerated Mantle
 Veridical Chain
 Vermeil Circlet
 Veteran Sabatons
@@ -1462,6 +1647,7 @@ Vitalic Ring
 Volant Quiver
 Volatile Wand
 Voltaic Staff
+Voltaic Trap
 Voltfang Talisman
 Voodoo Focus
 Votive Raiment
@@ -1469,6 +1655,7 @@ Wanderer Armour
 Wanderer Shoes
 War Spear
 War Wraps
+Warbow
 Warded Helm
 Warden Bow
 Warding Quarterstaff
@@ -1488,6 +1675,7 @@ Whorl Focus
 Wicker Tiara
 Wide Belt
 Wildwood Talisman
+Wingbeat Talisman
 Winged Spear
 Withered Wand
 Wolfskin Mantle
@@ -1507,3 +1695,4 @@ Zealot Bow
 Zealot Crown
 Zealot Gauntlets
 Zealot Greathammer
+Zenith Vestments

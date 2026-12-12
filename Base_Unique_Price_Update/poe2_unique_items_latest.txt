@@ -1,15 +1,20 @@
 Ab Aeterno
+Abyssus
 Adonia's Ego
+Aegis Aurora
 Against the Darkness
 Agnar
+Ako's Answer
 Alkem Eira
 Alpha's Howl
 Amor Mandragora
+Ancestral Arbalest
 Andvarius
 Apep's Supremacy
 Apron of Emiran
 Arakaali's Gift
 Arvil's Wheel
+Ashcaller
 Ashrend
 Asphyxia's Wrath
 Assailum
@@ -26,6 +31,7 @@ Beacon of Azis
 Beetlebite
 Beira's Anguish
 Belly of the Beast
+Benevolence
 Berek's Grip
 Berek's Pass
 Berek's Respite
@@ -46,6 +52,7 @@ Blood of the Warrior
 Bloodbarrier
 Blueflame Bracers
 Bluetongue
+Bonemeld
 Bones of Ullr
 Brain Rattler
 Bramblejack
@@ -60,6 +67,7 @@ Bursting Decay
 Bushwhack
 Byrnabas
 Cadiro's Gambit
+Caged Mammoth
 Calgyra's Arc
 Call of the Brotherhood
 Candlemaker
@@ -92,10 +100,12 @@ Crown of the Victor
 Cruel Hegemony
 Cursecarver
 Daevata's Wind
+Daresso's Defiance
 Darkness Enthroned
 Darkray Vectors
 Death Articulated
 Death Rush
+Death's Hand
 Death's Harp
 Deathblow
 Deathrattle
@@ -114,20 +124,26 @@ Doomgate
 Doryani's Prototype
 Double Vision
 Dreadfist
+Dreadroar
 Dream Fragments
+Dreamer's Benediction
 Drillneck
 Duality
 Dunkelhalt
 Dusk Vigil
+Duskblight
 Dustbloom
 Earthbound
+Edge of Confluence
 Edyrn's Tusks
 Effigy of Cruelty
 Elevore
+Elysium
 Empire's Grasp
 Enezun's Charge
 Enfolding Dawn
 Erian's Cobble
+Ervig's Cane
 Eshtera's Path
 Essentia Sanguis
 Eventide Petals
@@ -138,6 +154,8 @@ Ezomyte Peak
 Facebreaker
 Fairgraves' Curse
 Feathered Fortress
+Fellflight
+Fidelio
 Fireflower
 Fixation of Yix
 Flesh Crucible
@@ -164,6 +182,7 @@ Glowswarm
 Goldrim
 Goregirdle
 Grand Spectrum
+Grasp of Undeath
 Gravebind
 Greed's Embrace
 Greentusk
@@ -174,6 +193,7 @@ Guiding Palm
 Guiding Palm of the Eye
 Guiding Palm of the Heart
 Guiding Palm of the Mind
+Hand of Weeping Black
 Hand of Wisdom and Action
 Hateforge
 Headhunter
@@ -181,6 +201,7 @@ Heart of the Well
 Heartbound Loop
 Heatshiver
 Heroic Tragedy
+Hiltless
 Hinekora's Sight
 Hoghunt
 Horns of Brynden
@@ -205,6 +226,7 @@ Jarngreipr
 Kalandra's Touch
 Kaltenhalt
 Kaom's Heart
+Kaom's Roots
 Keelhaul
 Keeper of the Arc
 Killjoy
@@ -250,6 +272,7 @@ Nebuloch
 Necromantle
 Ngamahu's Chosen
 Nightfall
+Nighthowl
 Nightscale
 Nightwalker
 Nocturne
@@ -260,7 +283,9 @@ Olroth's Resolve
 Olrovasara
 Opportunity
 Original Sin
+Oro's Sacrifice
 Painter's Servant
+Pale Sovereign's Demand
 Palm of the Dreamer
 Pariah's Embrace
 Perandus Seal
@@ -290,6 +315,7 @@ Redemption
 Redflare Conduit
 Revered Resin
 Reverie
+Riptide
 Rise of the Phoenix
 Rite of Passage
 Rondel de Ezo
@@ -307,6 +333,7 @@ Sandstorm Visage
 Sanguine Diviner
 Sanguis Heroum
 Scold's Bridle
+Screamcatcher
 Sculpted Suffering
 Season of the Hunt
 Seed of Cataclysm
@@ -315,11 +342,14 @@ Serle's Grit
 Serpent's Egg
 Serpent's Lesson
 Seske's Spoon
+Seven-League Step
 Shackles of the Wretched
 Shankgonne
+Shattered Moon
 Shavronne's Satchel
 Shiversting
 Shyaba
+Siegebreaker
 Sierran Inheritance
 Silks of Veneration
 Silverthorne
@@ -330,14 +360,18 @@ Skysliver
 Slivertongue
 Snakebite
 Snakepit
+Solerai's Radiance
 Solus Ipse
+Sorrowshroud
 Soul Mantle
 Soul Tether
+Spinehail
 Spire of Ire
 Spiteful Floret
 Splinter of Lorrata
 Splinterheart
 Split Personality
+Stalwart Ode
 Starkonja's Head
 Stone of Lazhwar
 Strugglescream
@@ -365,6 +399,7 @@ The Bringer of Rain
 The Burden of Leadership
 The Burden of Shadows
 The Burrower
+The Celestial Brace
 The Changing Seasons
 The Coming Calamity
 The Covenant
@@ -378,16 +413,20 @@ The Eternal Spark
 The Everlasting Gaze
 The Fall of the Axe
 The Fallen Formation
+The Flame of Hope
 The Flesh Poppet
 The Gnashing Sash
 The Grand Project
+The Hallowed Monarch
 The Hammer of Faith
 The Hollow Mask
+The Honoured Dead
 The Infinite Pursuit
 The Knight-errant
 The Last Flame
 The Last Lament
 The Lethal Draw
+The Leviathan
 The Master's Reach
 The Mutable Star
 The Ordained
@@ -398,18 +437,22 @@ The Rat Cage
 The Raven's Flock
 The Remembered Tales
 The Road Warrior
+The Sands of Time
 The Searing Touch
 The Sentry
 The Smiling Knight
 The Sunken Vessel
 The Surrender
 The Taming
+The Thaumic Draw
 The Three Dragons
 The Unborn Lich
 The Unleashed
 The Vertex
 The Vile Knight
 The Wailing Wall
+The Wanderer
+The Watcher in the Dark
 The Whispering Ice
 The Wicked Quill
 Thief's Torment
@@ -419,6 +462,7 @@ Thunderfist
 Thunderstep
 Tidebreaker
 Titanrot Cataphract
+Torchoak Step
 Trampletoe
 Treefingers
 Trenchtimbre
@@ -438,6 +482,8 @@ Venopuncture
 Ventor's Gamble
 Vestige of Darkness
 Vigilant View
+Vile Communion
+Viper's Pledge
 Vis Mortis
 Visage of Ayah
 Visions of Paradise
@@ -454,6 +500,7 @@ Whisper of the Brotherhood
 Widow's Reign
 Widowhail
 Window to Paradise
+Windripper
 Windscream
 Wings of Caelyn
 Winter's Bite
