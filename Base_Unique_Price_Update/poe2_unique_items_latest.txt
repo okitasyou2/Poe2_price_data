@@ -31,6 +31,8 @@ Beacon of Azis
 Beetlebite
 Beira's Anguish
 Belly of the Beast
+Belmund's Bandolier
+Belmund's Bane
 Benevolence
 Berek's Grip
 Berek's Pass
@@ -92,6 +94,7 @@ Cospri's Will
 Couture of Crimson
 Coward's Legacy
 Cracklecreep
+Cradle of Blood
 Crest of Ardura
 Crown of Eyes
 Crown of Thorns
@@ -203,6 +206,7 @@ Heatshiver
 Heroic Tragedy
 Hiltless
 Hinekora's Sight
+Hinekora's Will
 Hoghunt
 Horns of Brynden
 Horror's Flight
@@ -247,6 +251,7 @@ Luminous Pace
 Lycosidae
 Mageblood
 Mahuxotl's Machination
+Makoto
 Maligaro's Virtuosity
 Marohi Erqi
 Mask of the Sanguimancer
@@ -288,6 +293,7 @@ Painter's Servant
 Pale Sovereign's Demand
 Palm of the Dreamer
 Pariah's Embrace
+Penance
 Perandus Seal
 Perfidy
 Periphery
@@ -313,6 +319,7 @@ Redbeak
 Redblade Banner
 Redemption
 Redflare Conduit
+Reins of the Lord
 Revered Resin
 Reverie
 Riptide
@@ -322,6 +329,7 @@ Rondel de Ezo
 Rondel of Fragility
 Runeseeker's Call
 Ryslatha's Coil
+Sable Edge
 Sacred Flame
 Sacrosanctum
 Sadist's Mercy

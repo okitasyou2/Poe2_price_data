@@ -182,6 +182,7 @@ Condemned Talisman
 Conduit Trap
 Conjurer Mantle
 Conqueror Plate
+Conscripted Instrument
 Construct Crossbow
 Construct Hammer
 Corona Amulet
@@ -194,6 +195,7 @@ Corvus Mantle
 Coursing Spear
 Covered Sabatons
 Covert Hood
+Covetous Blade
 Cowled Helm
 Crackling Quarterstaff
 Crescent Axe
@@ -219,6 +221,7 @@ Cultist Gauntlets
 Cultist Greathammer
 Cultist Tower Shield
 Cumbrous Crossbow
+Cursed Blade
 Cursespeaker's Robe
 Cutlass
 Daggerfoot Shoes
@@ -519,6 +522,7 @@ Lionheart Greaves
 Lithe Blade
 Lizardscale Boots
 Lizardscale Coat
+Loaded Belt
 Long Belt
 Long Quarterstaff
 Lumbering Talisman
@@ -710,8 +714,10 @@ Rugged Cuirass
 Ruination Maul
 Runed Focus
 Runefather's Grasping Mail
+Runeforged Abyssal Cuirass
 Runeforged Adherent Cuffs
 Runeforged Adherent's Raiment
+Runeforged Adorned Coat
 Runeforged Adorned Gloves
 Runeforged Adorned Wraps
 Runeforged Aged Cuffs
@@ -725,10 +731,12 @@ Runeforged Ancient Cuffs
 Runeforged Ancient Mitts
 Runeforged Antler Focus
 Runeforged Apostle Leggings
+Runeforged Arcane Raiment
 Runeforged Arced Blade
 Runeforged Archon Crown
 Runeforged Arrayed Focus
 Runeforged Ascetic Garb
+Runeforged Assassin Garb
 Runeforged Attuned Focus
 Runeforged Austere Garb
 Runeforged Avian Mask
@@ -745,6 +753,8 @@ Runeforged Belted Coat
 Runeforged Blacksteel Crest Shield
 Runeforged Blacksteel Gauntlets
 Runeforged Blacksteel Sabatons
+Runeforged Blacksteel Tower Shield
+Runeforged Bladed Shoes
 Runeforged Bladeguard Buckler
 Runeforged Blazon Crest Shield
 Runeforged Bold Sabatons
@@ -789,6 +799,7 @@ Runeforged Conqueror Plate
 Runeforged Corsair Cap
 Runeforged Corsair Coat
 Runeforged Corsair Vest
+Runeforged Corvus Mantle
 Runeforged Covered Sabatons
 Runeforged Covert Hood
 Runeforged Cowled Helm
@@ -812,6 +823,8 @@ Runeforged Death Mantle
 Runeforged Death Mask
 Runeforged Decorated Helm
 Runeforged Deerstalker Hood
+Runeforged Defiant Tower Shield
+Runeforged Deified Crest Shield
 Runeforged Dekharan Crest Shield
 Runeforged Desert Buckler
 Runeforged Desert Cap
@@ -841,8 +854,10 @@ Runeforged Emblem Crest Shield
 Runeforged Embossed Boots
 Runeforged Embroidered Boots
 Runeforged Embroidered Gloves
+Runeforged Empyreal Crest Shield
 Runeforged Engraved Bracers
 Runeforged Engraved Focus
+Runeforged Enlightened Robe
 Runeforged Explorer Armour
 Runeforged Exquisite Vest
 Runeforged Face Mask
@@ -879,6 +894,7 @@ Runeforged Garment
 Runeforged Gauze Wraps
 Runeforged Gilded Vestments
 Runeforged Gilt Leggings
+Runeforged Gladiator Armour
 Runeforged Gladiatorial Helm
 Runeforged Gleaming Cuffs
 Runeforged Glorious Plate
@@ -912,6 +928,7 @@ Runeforged Heavy Crown
 Runeforged Heavy Plate
 Runeforged Heraldric Tower Shield
 Runeforged Hermit Garb
+Runeforged Heroic Armour
 Runeforged Hewn Mask
 Runeforged Hexer's Robe
 Runeforged Hooded Mask
@@ -962,6 +979,7 @@ Runeforged Lizardscale Boots
 Runeforged Lizardscale Coat
 Runeforged Long Quarterstaff
 Runeforged Luxurious Slippers
+Runeforged Magus Focus
 Runeforged Magus Tiara
 Runeforged Mail Sabatons
 Runeforged Mail Vestments
@@ -977,6 +995,7 @@ Runeforged Massive Mitts
 Runeforged Monastic Garb
 Runeforged Monument Greaves
 Runeforged Morning Star
+Runeforged Mosaic Targe
 Runeforged Moulded Mitts
 Runeforged Mystic Raiment
 Runeforged Nettle Talisman
@@ -1074,6 +1093,7 @@ Runeforged Shortbow
 Runeforged Shrouded Mail
 Runeforged Shrouded Vest
 Runeforged Sigil Crest Shield
+Runeforged Signet Cuffs
 Runeforged Silk Robe
 Runeforged Silk Slippers
 Runeforged Sirenscale Gloves
@@ -1106,6 +1126,7 @@ Runeforged Steelpoint Quarterstaff
 Runeforged Steelpoint Shoes
 Runeforged Stitched Gloves
 Runeforged Stocky Mitts
+Runeforged Stoic Crest Shield
 Runeforged Stone Cuirass
 Runeforged Stone Greaves
 Runeforged Stone Targe
@@ -1143,6 +1164,8 @@ Runeforged Tribal Mask
 Runeforged Trimmed Greaves
 Runeforged Twig Circlet
 Runeforged Twig Focus
+Runeforged Twilight Tiara
+Runeforged Umbral Garb
 Runeforged Utility Wraps
 Runeforged Utzaal Cuirass
 Runeforged Vaal Crest Shield
@@ -1156,6 +1179,7 @@ Runeforged Vagabond Armour
 Runeforged Veiled Mask
 Runeforged Velour Shoes
 Runeforged Velvet Cap
+Runeforged Venerated Mantle
 Runeforged Vermeil Circlet
 Runeforged Veteran Sabatons
 Runeforged Vicious Talisman
@@ -1438,6 +1462,7 @@ Savage Greataxe
 Saw Blade
 Scale Mail
 Scalper's Jacket
+Scarlet Pendant
 Scholar's Raiment
 Scimitar
 Scoundrel Armour
@@ -1676,6 +1701,7 @@ Wicker Tiara
 Wide Belt
 Wildwood Talisman
 Wingbeat Talisman
+Winged Dagger
 Winged Spear
 Withered Wand
 Wolfskin Mantle
