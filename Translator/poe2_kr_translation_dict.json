@@ -594,7 +594,7 @@
     "regalia longsword": "예복 장검",
     "ultra greatsword": "초거대 대검",
     "sword slash": "검 베기",
-    "parry": "흘려보내기",
+    "parry": "Parry",
     "leather buckler": "가죽 버클러",
     "wooden buckler": "목재 버클러",
     "plated buckler": "판금 버클러",
@@ -5879,5 +5879,7 @@
     "makoto": "마코토",
     "penance": "속죄",
     "reins of the lord": "군주의 고삐",
-    "sable edge": "흑담비 칼날"
+    "sable edge": "흑담비 칼날",
+    "feasting blade": "연회의 칼날",
+    "graven stakes": "조각한 말뚝"
 }
