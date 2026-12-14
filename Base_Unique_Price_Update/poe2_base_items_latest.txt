@@ -720,6 +720,7 @@ Runeforged Adherent's Raiment
 Runeforged Adorned Coat
 Runeforged Adorned Gloves
 Runeforged Adorned Wraps
+Runeforged Aegis Buckler
 Runeforged Aged Cuffs
 Runeforged Altar Robe
 Runeforged Ancestor Tower Shield
@@ -1013,6 +1014,7 @@ Runeforged Ornate Gauntlets
 Runeforged Ornate Greaves
 Runeforged Ornate Mitts
 Runeforged Ornate Plate
+Runeforged Overclad Armour
 Runeforged Padded Leggings
 Runeforged Painted Tower Shield
 Runeforged Paragon Greathelm
@@ -1407,6 +1409,7 @@ Runemastered Tideseer Mantle
 Runemastered Titan Mitts
 Runemastered Tonal Focus
 Runemastered Torment Club
+Runemastered Torment Jacket
 Runemastered Torn Gloves
 Runemastered Tribal Mask
 Runemastered Trimmed Greaves
