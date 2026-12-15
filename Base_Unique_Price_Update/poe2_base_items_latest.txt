@@ -909,6 +909,7 @@ Runeforged Goldworked Tower Shield
 Runeforged Goliath Greathelm
 Runeforged Gothic Quarterstaff
 Runeforged Grand Bracers
+Runeforged Grand Targe
 Runeforged Grasping Mail
 Runeforged Grim Gloves
 Runeforged Grinning Mask
@@ -1243,6 +1244,7 @@ Runemastered Braced Sabatons
 Runemastered Braced Tower Shield
 Runemastered Brimmed Helm
 Runemastered Bronze Greaves
+Runemastered Buckled Wraps
 Runemastered Burnished Gauntlets
 Runemastered Chain Mail
 Runemastered Chain Tiara
