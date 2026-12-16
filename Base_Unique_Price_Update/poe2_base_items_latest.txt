@@ -739,6 +739,7 @@ Runeforged Arrayed Focus
 Runeforged Ascetic Garb
 Runeforged Assassin Garb
 Runeforged Attuned Focus
+Runeforged Aureate Targe
 Runeforged Austere Garb
 Runeforged Avian Mask
 Runeforged Avian Targe
