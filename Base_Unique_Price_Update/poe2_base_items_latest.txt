@@ -735,6 +735,7 @@ Runeforged Apostle Leggings
 Runeforged Arcane Raiment
 Runeforged Arced Blade
 Runeforged Archon Crown
+Runeforged Array Buckler
 Runeforged Arrayed Focus
 Runeforged Ascetic Garb
 Runeforged Assassin Garb
