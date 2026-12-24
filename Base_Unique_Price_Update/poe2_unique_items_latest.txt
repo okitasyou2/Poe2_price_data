@@ -10,6 +10,7 @@ Alpha's Howl
 Amor Mandragora
 Ancestral Arbalest
 Andvarius
+Anoint in Blood
 Apep's Supremacy
 Apron of Emiran
 Arakaali's Gift
@@ -174,6 +175,7 @@ From Nothing
 Frostbreath
 Fury of the King
 Gamblesprint
+Gatecrasher
 Geofri's Sanctuary
 Ghostmarch
 Ghostwrithe
@@ -183,6 +185,7 @@ Gloamgown
 Gloomform
 Glowswarm
 Goldrim
+Goldshaper
 Goregirdle
 Grand Spectrum
 Grasp of Undeath
@@ -520,5 +523,6 @@ Xoph's Blood
 Yoke of Suffering
 Yriel's Fostering
 Zaida's Longevity
+Zalatl's Ire
 Zerphi's Genesis
 Zerphi's Serape
